@@ -2,7 +2,7 @@
 
 This document outlines the planned features and improvements for Treep.
 
-## Current Version (1.0.0)
+## Current Version (1.3.0)
 
 ✅ Core graph/tree data structures  
 ✅ Traversal algorithms (BFS, DFS, shortest path)  
