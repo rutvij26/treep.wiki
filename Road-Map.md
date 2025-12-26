@@ -46,7 +46,7 @@ This document outlines the planned features and improvements for Treep.
 ### Phase 5: Documentation 🚧
 - [x] Documentation site with dark/light mode toggle
 - [x] User-friendly examples and code snippets
-- [ ] Github Pages deployment
+- [x] Github Pages deployment
 
 ## Long-term Goals
 
