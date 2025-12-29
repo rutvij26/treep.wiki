@@ -1,6 +1,3 @@
-# Performance Benchmarks
-
-This document tracks performance metrics for Treep operations.
 
 ## Benchmark Results (After All Optimizations)
 
